@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>24/7 Emergency Electrician Sydney | Able Electrician</title>
+  <meta name="description" content="Local 24 hour electrician for urgent electrical faults, storm damage and power restoration across Sydney. 1-hour arrival target. Call 0421 336 049.">
+  <style>
+    :root {
+      --bg-dark: #0B131E;
+      --card-bg: #131E2E;
+      --accent-yellow: #FBC62D;
+      --accent-yellow-hover: #e5b220;
+      --text-white: #FFFFFF;
+      --text-muted: #B0B8C4;
+      --text-dark: #0B131E;
+      --border-subtle: rgba(255, 255, 255, 0.12);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg-dark);
+      color: var(--text-white);
+      line-height: 1.5;
+      padding-bottom: calc(80px + env(safe-area-inset-bottom));
+      overflow-x: hidden;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 0 18px;
+    }
+
+    /* Header */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      padding: 16px 0;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      text-decoration: none;
+      flex-shrink: 0;
+    }
+
+    .logo-icon {
+      width: 22px;
+      height: 22px;
+      fill: var(--accent-yellow);
+    }
+
+    .logo-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.05;
+    }
+
+    .logo-main {
+      font-weight: 800;
+      font-size: 1.1rem;
+      color: var(--text-white);
+      letter-spacing: 0.5px;
+    }
+
+    .logo-sub {
+      font-weight: 700;
+      font-size: 0.62rem;
+      color: var(--accent-yellow);
+      letter-spacing: 1.4px;
+    }
+
+    .header-cta {
+      background-color: var(--accent-yellow);
+      color: var(--text-dark);
+      font-weight: 700;
+      font-size: 0.82rem;
+      padding: 10px 14px;
+      border-radius: 8px;
+      text-decoration: none;
+      white-space: nowrap;
+      transition: background-color 0.2s;
+    }
+
+    .header-cta:hover {
+      background-color: var(--accent-yellow-hover);
+    }
+
+    /* Hero Section */
+    .hero {
+      padding: 16px 0 28px;
+    }
+
+    .status-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.9px;
+      color: var(--accent-yellow);
+      text-transform: uppercase;
+      margin-bottom: 14px;
+    }
+
+    .status-dot {
+      width: 8px;
+      height: 8px;
+      background-color: var(--accent-yellow);
+      border-radius: 50%;
+      box-shadow: 0 0 8px var(--accent-yellow);
+      flex-shrink: 0;
+    }
+
+    h1 {
+      font-size: clamp(2rem, 8.5vw, 3.1rem);
+      font-weight: 800;
+      line-height: 1.1;
+      margin-bottom: 16px;
+      letter-spacing: -0.5px;
+    }
+
+    h1 span {
+      color: var(--accent-yellow);
+    }
+
+    .lead-bold {
+      font-size: 1.1rem;
+      font-weight: 700;
+      margin-bottom: 10px;
+      color: var(--text-white);
+    }
+
+    .lead-desc {
+      font-size: 0.96rem;
+      color: var(--text-muted);
+      margin-bottom: 24px;
+    }
+
+    /* Main Call Button */
+    .main-cta {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      width: 100%;
+      min-height: 58px;
+      background-color: var(--accent-yellow);
+      color: var(--text-dark);
+      font-size: clamp(1.25rem, 5vw, 1.45rem);
+      font-weight: 800;
+      padding: 16px 20px;
+      border-radius: 12px;
+      text-decoration: none;
+      margin-bottom: 12px;
+      transition: transform 0.15s, background-color 0.2s;
+    }
+
+    .main-cta:hover {
+      background-color: var(--accent-yellow-hover);
+      transform: translateY(-1px);
+    }
+
+    .phone-icon {
+      width: 22px;
+      height: 22px;
+      fill: var(--text-dark);
+      flex-shrink: 0;
+    }
+
+    .disclaimer {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      margin-bottom: 24px;
+    }
+
+    /* Vehicle Card */
+    .vehicle-card {
+      position: relative;
+      border-radius: 14px;
+      overflow: hidden;
+      border: 1px solid var(--border-subtle);
+      background-color: #162232;
+    }
+
+    .vehicle-card img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .response-badge {
+      position: absolute;
+      bottom: 12px;
+      left: 12px;
+      background-color: var(--accent-yellow);
+      color: var(--text-dark);
+      padding: 8px 12px;
+      border-radius: 8px;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.45);
+    }
+
+    .response-badge strong {
+      display: block;
+      font-size: 1.15rem;
+      font-weight: 800;
+      line-height: 1.05;
+    }
+
+    .response-badge span {
+      display: block;
+      font-size: 0.6rem;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+    }
+
+    .concept-caption {
+      position: absolute;
+      bottom: 10px;
+      right: 10px;
+      background: rgba(11, 19, 30, 0.82);
+      color: var(--text-white);
+      font-size: 0.65rem;
+      padding: 4px 8px;
+      border-radius: 4px;
+    }
+
+    /* FAQ Section */
+    .faq-section {
+      padding: 24px 0 36px;
+      border-top: 1px solid var(--border-subtle);
+    }
+
+    .faq-label {
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 1.2px;
+      color: var(--accent-yellow);
+      text-transform: uppercase;
+      margin-bottom: 6px;
+    }
+
+    .faq-section h2 {
+      font-size: clamp(1.35rem, 5.5vw, 1.65rem);
+      font-weight: 800;
+      margin-bottom: 18px;
+      line-height: 1.2;
+    }
+
+    .faq-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .faq-item {
+      background-color: var(--card-bg);
+      border: 1px solid var(--border-subtle);
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
+    .faq-item summary {
+      list-style: none;
+      padding: 15px 16px;
+      font-weight: 700;
+      font-size: 0.95rem;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      line-height: 1.35;
+    }
+
+    .faq-item summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .faq-item summary::after {
+      content: "+";
+      color: var(--accent-yellow);
+      font-size: 1.3rem;
+      font-weight: 800;
+      line-height: 1;
+      flex-shrink: 0;
+    }
+
+    .faq-item[open] summary::after {
+      content: "-";
+    }
+
+    .faq-answer {
+      padding: 0 16px 15px;
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      line-height: 1.6;
+    }
+
+    /* Sticky Footer Bar */
+    .sticky-footer {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      background-color: var(--accent-yellow);
+      z-index: 100;
+      padding-bottom: env(safe-area-inset-bottom);
+      box-shadow: 0 -4px 16px rgba(0, 0, 0, 0.35);
+    }
+
+    .sticky-footer a {
+      display: block;
+      text-align: center;
+      padding: 16px;
+      color: var(--text-dark);
+      font-weight: 800;
+      font-size: 1rem;
+      letter-spacing: 0.5px;
+      text-decoration: none;
+    }
+
+    /* Extra Small Phones (e.g., iPhone SE / 360px wide) */
+    @media (max-width: 390px) {
+      .container {
+        padding: 0 14px;
+      }
+
+      .logo-main {
+        font-size: 1rem;
+      }
+
+      .logo-sub {
+        font-size: 0.58rem;
+      }
+
+      .header-cta {
+        font-size: 0.76rem;
+        padding: 8px 11px;
+      }
+
+      .response-badge {
+        bottom: 8px;
+        left: 8px;
+        padding: 6px 10px;
+      }
+
+      .response-badge strong {
+        font-size: 1rem;
+      }
+
+      .concept-caption {
+        bottom: 8px;
+        right: 8px;
+        font-size: 0.58rem;
+        padding: 3px 6px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <!-- Top Navigation -->
+    <header>
+      <a href="/" class="logo">
+        <svg class="logo-icon" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/>
+        </svg>
+        <div class="logo-text">
+          <span class="logo-main">ABLE</span>
+          <span class="logo-sub">ELECTRICIAN</span>
+        </div>
+      </a>
+      <a href="tel:0421336049" class="header-cta">Call 0421 336 049</a>
+    </header>
+
+    <!-- Main Hero Content -->
+    <main class="hero">
+      <div class="status-badge">
+        <span class="status-dot"></span>
+        ON CALL 24 HOURS &bull; 7 DAYS
+      </div>
+
+      <h1>24/7 Emergency<br>Electrician <span>Sydney</span></h1>
+
+      <p class="lead-bold">No power? No lights? Call Able.</p>
+      <p class="lead-desc">
+        Local 24 hour electrician for urgent electrical faults, storm damage and power restoration across Sydney.
+      </p>
+
+      <a href="tel:0421336049" class="main-cta">
+        <svg class="phone-icon" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M6.62 10.79a15.053 15.053 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 011 1V20a1 1 0 01-1 1C10.61 21 3 13.39 3 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.46.57 3.58a1 1 0 01-.25 1.01l-2.2 2.2z"/>
+        </svg>
+        0421 336 049
+      </a>
+
+      <p class="disclaimer">1-hour arrival target, subject to location and availability.</p>
+
+      <!-- Vehicle Showcase -->
+      <div class="vehicle-card">
+        <img src="images/ute26.jpg" alt="Able Electrician 24/7 On Call Service Ute">
+        <div class="response-badge">
+          <strong>1 HOUR</strong>
+          <span>RESPONSE TARGET</span>
+        </div>
+        <span class="concept-caption">Service vehicle branding concept</span>
+      </div>
+    </main>
+
+    <!-- FAQ Section -->
+    <section class="faq-section" aria-labelledby="faq-heading">
+      <div class="faq-label">Common Questions</div>
+      <h2 id="faq-heading">24/7 Emergency Electrician FAQs</h2>
+
+      <div class="faq-list">
+        <details class="faq-item" open>
+          <summary>How fast can an emergency electrician get to my Sydney property?</summary>
+          <div class="faq-answer">
+            We aim for a 1-hour arrival across Sydney metro suburbs, 24 hours a day, 7 days a week—including weekends and public holidays—subject to traffic and technician availability.
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>What counts as an electrical emergency?</summary>
+          <div class="faq-answer">
+            Call immediately if you have a sudden power outage, burning smells from outlets or switchboards, sparking wires, exposed live cables, storm or water damage, or a safety switch (RCD) that keeps tripping and won't reset.
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>What should I do if I smell burning or see sparks from my switchboard?</summary>
+          <div class="faq-answer">
+            Do not touch the switchboard or any wet appliances. Keep everyone clear of the area, call 0421 336 049 right away, and if there is active fire or smoke, call 000 immediately.
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>Can you fix power issues caused by overhead cables or private poles?</summary>
+          <div class="faq-answer">
+            Yes. We handle urgent fault finding, switchboard repairs, consumer mains issues, and Level 2 ASP network-related emergencies across Sydney.
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>How does after-hours pricing work?</summary>
+          <div class="faq-answer">
+            When you call, we explain our call-out rate upfront before dispatching a technician. Once on site, we diagnose the fault and provide clear pricing before starting repair work.
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>Do you carry replacement parts in your service vehicles?</summary>
+          <div class="faq-answer">
+            Yes. Our emergency utes are stocked with common circuit breakers, RCD safety switches, fuses, cabling, and testing equipment so most faults can be restored on the first visit.
+          </div>
+        </details>
+      </div>
+    </section>
+  </div>
+
+  <!-- Sticky Bottom Call Bar -->
+  <div class="sticky-footer">
+    <a href="tel:0421336049">CALL NOW &bull; 0421 336 049</a>
+  </div>
+
+</body>
+</html>
