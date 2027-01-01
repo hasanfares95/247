@@ -16,16 +16,20 @@
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <style>
-    :root {
+      :root {
       --bg-white: #FFFFFF;
       --card-bg: #F8FAFC;
       --accent-red: #D91E2A;
       --accent-red-hover: #B81822;
+      --flash-yellow: #FDBB07;
+      --flash-yellow-hover: #E5A800;
+      --logo-dark: #031524;
       --text-black: #0F172A;
       --text-muted: #334155;
       --text-white: #FFFFFF;
       --border-subtle: rgba(15, 23, 42, 0.14);
     }
+
     * {
       box-sizing: border-box;
       margin: 0;
@@ -88,20 +92,21 @@
       letter-spacing: 1.4px;
     }
     .header-cta {
-      background-color: var(--accent-red);
-      color: var(--text-white);
+      background-color: var(--flash-yellow);
+      color: var(--logo-dark);
       font-weight: 800;
       font-size: 0.85rem;
       padding: 10px 14px;
       border-radius: 8px;
       text-decoration: none;
       white-space: nowrap;
-      box-shadow: 0 2px 8px rgba(217, 30, 42, 0.25);
+      box-shadow: 0 2px 8px rgba(3, 21, 36, 0.14);
       transition: background-color 0.2s;
     }
     .header-cta:hover {
-      background-color: var(--accent-red-hover);
+      background-color: var(--flash-yellow-hover);
     }
+
     /* Hero Section */
     .hero {
       padding: 20px 0 28px;
@@ -157,16 +162,37 @@
       color: var(--text-muted);
       margin-bottom: 24px;
     }
+        /* Top Image Banner */
+    .top-banner {
+      width: 100%;
+      margin-top: 12px;
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid var(--border-subtle);
+    }
+
+    .top-banner a {
+      display: block;
+    }
+
+    .top-banner img {
+      width: 100%;
+      height: auto;
+      max-height: 220px;
+      object-fit: cover;
+      display: block;
+    }
+
     /* Main Call Button */
-    .main-cta {
+     .main-cta {
       display: flex;
       align-items: center;
       justify-content: center;
       gap: 10px;
       width: 100%;
       min-height: 58px;
-      background-color: var(--accent-red);
-      color: var(--text-white);
+      background-color: var(--flash-yellow);
+      color: var(--logo-dark);
       font-size: clamp(1.25rem, 5vw, 1.45rem);
       font-weight: 800;
       padding: 16px 20px;
@@ -174,17 +200,17 @@
       text-decoration: none;
       margin-top: 18px;
       margin-bottom: 18px;
-      box-shadow: 0 4px 14px rgba(217, 30, 42, 0.3);
+      box-shadow: 0 4px 14px rgba(253, 187, 7, 0.35);
       transition: transform 0.15s, background-color 0.2s;
     }
-    .main-cta:hover {
-      background-color: var(--accent-red-hover);
+   .main-cta:hover {
+      background-color: var(--flash-yellow-hover);
       transform: translateY(-1px);
     }
-    .phone-icon {
+      .phone-icon {
       width: 22px;
       height: 22px;
-      fill: var(--text-white);
+      fill: var(--logo-dark);
       flex-shrink: 0;
     }
     /* Vehicle Card */
@@ -371,21 +397,21 @@
       line-height: 1.6;
     }
     /* Sticky Footer Bar */
-    .sticky-footer {
+     .sticky-footer {
       position: fixed;
       bottom: 0;
       left: 0;
       width: 100%;
-      background-color: var(--accent-red);
+      background-color: var(--flash-yellow);
       z-index: 100;
       padding-bottom: env(safe-area-inset-bottom);
-      box-shadow: 0 -4px 16px rgba(15, 23, 42, 0.2);
+      box-shadow: 0 -4px 16px rgba(3, 21, 36, 0.16);
     }
-    .sticky-footer a {
+     .sticky-footer a {
       display: block;
       text-align: center;
       padding: 16px;
-      color: var(--text-white);
+      color: var(--logo-dark);
       font-weight: 800;
       font-size: 1.05rem;
       letter-spacing: 0.5px;
@@ -420,6 +446,13 @@
 <body>
   <div class="container">
     <!-- Top Navigation -->
+         <!-- Top Banner -->
+    <div class="top-banner">
+      <a href="tel:0421336049">
+        <img src="images/newb.jpeg" alt="Able Electrician 24/7 Emergency Service Banner">
+      </a>
+    </div>
+
     <header>
       <a href="/" class="logo">
         <svg class="logo-icon" viewBox="0 0 24 24" aria-hidden="true">
