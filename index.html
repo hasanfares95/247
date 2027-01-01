@@ -491,13 +491,14 @@
       </div>
 
       <h1 id="main-heading">24/7 Emergency<br>Electrician <span>Sydney</span></h1>
+      <p class="lead-bold">&bull;No power? No lights? Call Able.</p>
+      <p class="lead-bold">&bull;Authorised Asp Level 2 Electrician</p>
+      <p class="lead-bold">&bull;Local 24/7 emergency electricians <span class="suburb-location">across Sydney</span>. Fast response, day or night.</p>
+      <p class="lead-bold">&bull;No power? No lights? Call your local emergency electrician for urgent repairs.</p>
+      <p class="lead-bold">&bull;On call 24 hours a day, with a one-hour arrival target, subject to availability.</p>
+      <p class="lead-bold">&bull;Expert electrical fault finding, urgent repairs and power restoration <span class="suburb-location">across Sydney</span>.</p>
 
-      <p class="lead-bold">No power? No lights? Call Able.</p>
-      <p class="lead-desc" id="hero-desc">
-        Local 24 hour electrician for urgent electrical faults, storm damage and power restoration across Sydney.
-      </p>
-
-      <a href="tel:0421336049" class="main-cta">
+         <a href="tel:0421336049" class="main-cta">
         <svg class="phone-icon" viewBox="0 0 24 24" aria-hidden="true">
           <path d="M6.62 10.79a15.053 15.053 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 011 1V20a1 1 0 01-1 1C10.61 21 3 13.39 3 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.46.57 3.58a1 1 0 01-.25 1.01l-2.2 2.2z"/>
         </svg>
@@ -643,7 +644,13 @@
         }
       }
     })();
+
+            document.querySelectorAll('.suburb-location').forEach(el => {
+          el.textContent = `in ${suburb}`;
+        });
+
   </script>
+
 
 </body>
 </html>
